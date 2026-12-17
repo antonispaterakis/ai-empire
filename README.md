@@ -1,6 +1,6 @@
 # AI Empire
 
-> An AI-powered content factory that watches your YouTube Analytics, learns what goes viral, and generates optimized short-form video packages automatically.
+> A Python and CrewAI prototype for planning short-form videos, with optional YouTube Analytics input.
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![CrewAI](https://img.shields.io/badge/built%20with-CrewAI-orange)](https://github.com/crewAIInc/crewAI)
@@ -12,7 +12,7 @@
 
 Most AI content tools generate scripts in a vacuum. They have no idea what actually performs well on *your* channel.
 
-**AI Empire is different.** It plugs into your YouTube Analytics, studies what works (high CTR, strong retention, viral hooks) and what doesn't, and uses that data to guide an 11-agent production crew. Every video it creates is informed by real performance data. The more you use it, the smarter it gets.
+The prototype uses optional channel analytics as input to its planning workflow. It does not establish that the generated content will improve retention, click-through rate, or views.
 
 ## How It Works
 
